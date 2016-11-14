@@ -1,6 +1,6 @@
-## [SoftGrid Architecture](https://github.com/smartgridadsc/SoftGrid/wiki/SoftGrid-Architecture)
+## [SoftGrid Architecture](https://github.com/smartgridadsc/SoftGrid/wiki/03. SoftGrid-Architecture)
 ## [Getting Started](https://github.com/smartgridadsc/SoftGrid/wiki/02. Getting-Started-Guide)
-## [Developer Support](https://github.com/smartgridadsc/SoftGrid/wiki/Developer-Support)
+## [Developer Support](https://github.com/smartgridadsc/SoftGrid/wiki/04. Developer-Support)
 ## [Implemented API Paths](https://github.com/smartgridadsc/smarSoftGridpower/wiki/Implemented-API-Paths)
 ### [Experiment Request (Path : /experiment)](https://github.com/SoftGrid/smartpower/wiki/Experiment-Request)
 ### [Request File (Path : /request)](https://github.com/SoftGrid/smartpower/wiki/Request-File)
