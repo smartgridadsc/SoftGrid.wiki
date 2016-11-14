@@ -1,10 +1,10 @@
-## [SoftGrid Architecture](https://github.com/smartgridadsc/smartpower/wiki/SoftGrid-Architecture)
-## [Getting Started](https://github.com/smartgridadsc/smartpower/wiki/Getting-Started)
-## [Developer Support](https://github.com/smartgridadsc/smartpower/wiki/Developer-Support)
-## [Implemented API Paths](https://github.com/smartgridadsc/smartpower/wiki/Implemented-API-Paths)
-### [Experiment Request (Path : /experiment)](https://github.com/smartgridadsc/smartpower/wiki/Experiment-Request)
-### [Request File (Path : /request)](https://github.com/smartgridadsc/smartpower/wiki/Request-File)
-### [Transfer File (Path : /transfer)](https://github.com/smartgridadsc/smartpower/wiki/Transfer-File)
+## [SoftGrid Architecture](https://github.com/smartgridadsc/SoftGrid/wiki/SoftGrid-Architecture)
+## [Getting Started](https://github.com/smartgridadsc/SoftGrid/wiki/Getting-Started)
+## [Developer Support](https://github.com/smartgridadsc/SoftGrid/wiki/Developer-Support)
+## [Implemented API Paths](https://github.com/smartgridadsc/smarSoftGridpower/wiki/Implemented-API-Paths)
+### [Experiment Request (Path : /experiment)](https://github.com/SoftGrid/smartpower/wiki/Experiment-Request)
+### [Request File (Path : /request)](https://github.com/SoftGrid/smartpower/wiki/Request-File)
+### [Transfer File (Path : /transfer)](https://github.com/SoftGrid/smartpower/wiki/Transfer-File)
 ## Network and Communication Protocols
 ### IP and Port Configurations
 ### IEC 60870-104
